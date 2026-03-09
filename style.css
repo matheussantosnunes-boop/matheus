@@ -1,0 +1,83 @@
+/* Configurações básicas para o site ficar bonito em qualquer navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; /* Faz o deslize do menu ser suave */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menu no Topo */
+header {
+    background-color: #2d5a27; /* Verde escuro para o menu */
+    color: white;
+    padding: 1rem 0;
+    position: fixed; /* Deixa o menu sempre visível no topo */
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #a8e6cf; /* Muda de cor ao passar o mouse */
+}
+
+/* Estilização dos "Slides" */
+.slide {
+    padding: 100px 20px;
+    min-height: 100vh; /* Cada slide ocupa a altura inteira da tela */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Cores alternadas para os slides para separar visualmente */
+#slide1, #slide3 { background-color: #f1f8e9; } /* Verde bem clarinho */
+#slide2, #slide4 { background-color: #ffffff; }
+
+h1 { font-size: 3rem; color: #2d5a27; margin-bottom: 1rem; }
+h2 { font-size: 2.5rem; color: #4caf50; margin-bottom: 0.5rem; }
+h3 { margin-bottom: 1.5rem; color: #666; }
+
+ul {
+    text-align: left;
+    display: inline-block;
+    font-size: 1.2rem;
+}
+
+li { margin-bottom: 10px; }
+
+/* Botão de interação */
+button {
+    background-color: #4caf50;
